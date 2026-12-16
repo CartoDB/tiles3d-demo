@@ -9,7 +9,7 @@ export const TemperatureLayer = new CartoLayer({
   id: 'temperature',
   connection: '3dtiles-demo',
   type: MAP_TYPES.RASTER,
-  data: 'cartobq.public_account.temperature_raster_int8_new',
+  data: 'carto-public-resources.public_account.temperature_raster_int8_new',
   formatTiles: 'binary',
   tileSize: 256,
   getFillColor: colorBins({
